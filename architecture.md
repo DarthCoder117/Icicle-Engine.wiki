@@ -4,13 +4,13 @@ The Icicle Engine uses a virtual file system that allows mounting multiple folde
 The game loop of the Icicle Engine will be optimized for multithreaded systems. Frames will be synchronized only at key synchronization points where certain data is required to be ready. An update step should follow an execution flow like shown below:
 * resource loading thread
 * per-frame processing
-  1 collect input
+  * collect input
     * buffer controller input
     * buffer keyboard input
     * buffer network messages
     * etc...
-  2 process events generated last frame
-  3 update game systems
+  * process events generated last frame
+  * update game systems
     * update physics
     * update animation
     * update audio
