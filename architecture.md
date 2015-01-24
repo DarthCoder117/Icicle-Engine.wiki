@@ -15,8 +15,8 @@ The game loop of the Icicle Engine will be optimized for multithreaded systems. 
     * update animation
     * update audio
 * render last frame
-  1 calculate scene transforms
-  2 cull invisible objects
-  3 draw visible objects
-  4 sort object list for rendering
-  5 submit frame to GPU
+  * calculate scene transforms
+  * cull invisible objects
+  * draw visible objects
+  * sort object list for rendering
+  * submit frame to GPU
